@@ -5,6 +5,8 @@ Antigravity, Cline, Aider, OpenCode, etc. which can run the
 [**PaperOrchestra**](https://arxiv.org/pdf/2604.05018) multi-agent pipeline for
 turning unstructured research materials into a submission-ready LaTeX paper.
 
+This repo was made before the code was open-sourced for this paper. Now it is open-sourced at: [https://github.com/google-research/paper-orchestra](https://github.com/google-research/paper-orchestra)
+
 > Song, Y., Song, Y., Pfister, T., Yoon, J.
 > *PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing.*
 > arXiv:2604.05018, 2026. <https://arxiv.org/pdf/2604.05018>
